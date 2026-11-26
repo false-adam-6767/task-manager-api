@@ -1,0 +1,17 @@
+# Environment variables (keeps your MONGO_URI and passwords off GitHub!)
+.env
+.env.*
+!.env.example
+
+# Dependencies (anyone cloning your repo runs `npm install` instead)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor junk files
+.DS_Store
+Thumbs.db
+.vscode/
